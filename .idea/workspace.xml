@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d5a273a4-b49f-4d2c-b8cd-1e0c68807a80" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="31rXb0jrlI8h6AnMRNF38GvBQGO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Ex01Hipotenusa.executor": "Run",
+    "Application.Ex01Hipotenuza.executor": "Run",
+    "Application.Exe01Cadastro.executor": "Run",
+    "Application.Exe06Fatorial.executor": "Run",
+    "Application.Exe10Cadastro.executor": "Run",
+    "Application.Exer01AlistamentoMilitar.executor": "Run",
+    "Application.Exer01Hipotenusa.executor": "Run",
+    "Application.Exer01Hipotenuza.executor": "Run",
+    "Application.Exer01SorteioNumero.executor": "Run",
+    "Application.Exer01Titulo.executor": "Run",
+    "Application.Exer02FuncaoMaior.executor": "Run",
+    "Application.Exer02LarguraAltura.executor": "Run",
+    "Application.Exer02Sexo.executor": "Run",
+    "Application.Exer02VelocidadeVeiculo.executor": "Run",
+    "Application.Exer03.executor": "Run",
+    "Application.Exer03Area.executor": "Run",
+    "Application.Exer03AumentoSalario.executor": "Run",
+    "Application.Exer03Letra.executor": "Run",
+    "Application.Exer04CaculadoraCas.executor": "Run",
+    "Application.Exer04ConversaoDeNumero.executor": "Run",
+    "Application.Exer04ConversãoDeNumero.executor": "Run",
+    "Application.Exer04ForNumeroPrimo.executor": "Run",
+    "Application.Exer04ListaNomes.executor": "Run",
+    "Application.Exer04ListaNumeros.executor": "Run",
+    "Application.Exer04TermoPa.executor": "Run",
+    "Application.Exer05ForIdade.executor": "Run",
+    "Application.Exer05LogicaEstrela.executor": "Run",
+    "Application.Exer05NomeCompleto.executor": "Run",
+    "Application.Exer05NotaAluno.executor": "Run",
+    "Application.Exer06Cadastro.executor": "Run",
+    "Application.Exer06Fatorial.executor": "Run",
+    "Application.Exer06LendoMedidas.executor": "Run",
+    "Application.Exer06Palindro.executor": "Run",
+    "Application.Exer06Texto.executor": "Run",
+    "Application.Exer07ParImpar.executor": "Run",
+    "Application.Exer07PedraPapelTesoura.executor": "Run",
+    "Application.Exer07Porcentagem.executor": "Run",
+    "Application.Exer07Voto.executor": "Run",
+    "Application.Exer08Contagem.executor": "Run",
+    "Application.Exer08Idade.executor": "Run",
+    "Application.Exer08SequenciaFibonnaci.executor": "Run",
+    "Application.Exer08Valores.executor": "Run",
+    "Application.Exer09NumeroPar.executor": "Run",
+    "Application.Exer09Tabuada.executor": "Run",
+    "Application.Exer10FuncaoTreino.executor": "Run",
+    "Application.Exer10Peso.executor": "Run",
+    "Application.Exer11ListaSorteioSomaPar.executor": "Run",
+    "Application.Exer11Natacao.executor": "Run",
+    "Application.Exer11Tabuada.executor": "Run",
+    "Application.Hipotenusa.executor": "Run",
+    "Application.Texto.executor": "Run",
+    "Application.teste.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/levic/OneDrive/Documentos/Linguagens de programção/Java - Levi/LogicaProgramacaoJava",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.10389608",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "Console"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\levic\OneDrive\Documentos\Linguagens de programção\Java - Levi\LogicaProgramacaoJava\exercicios\estrutura.controle.repeticao" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\levic\OneDrive\Documentos\Linguagens de programção\Java - Levi\LogicaProgramacaoJava\exercicios\ForWhile" />
+      <recent name="C:\Users\levic\OneDrive\Documentos\Linguagens de programção\Java - Levi\LogicaProgramacaoJava\exercicios\estrutura.controle.repeticao" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d5a273a4-b49f-4d2c-b8cd-1e0c68807a80" name="Changes" comment="" />
+      <created>1756283232399</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756283232399</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/for/Exer02SequenciaFibonnaci.java</url>
+          <line>5</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/estrutura.decisao/Exer11Natacao.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/for/Exe01Cadastro.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/for/Exer04TermoPa.java</url>
+          <line>9</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/for/Exer06Cadastro.java</url>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/for/Exer11Tabuada.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/while/Exer01SorteioNumero.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/exercicios/while/Exer03Calculadora.java</url>
+          <line>40</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/LogicaProgramacaoJava$Exer06Fatorial.ic" NAME="Exer06Fatorial Coverage Results" MODIFIED="1758880457223" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>

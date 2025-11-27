@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/exercicios/for/ForWhile.iml" filepath="$PROJECT_DIR$/exercicios/for/ForWhile.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/LogicaProgramacaoJava.iml" filepath="$PROJECT_DIR$/.idea/LogicaProgramacaoJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/exercicios/estrutura.decisao/estrutura.controle.repeticao.iml" filepath="$PROJECT_DIR$/exercicios/estrutura.decisao/estrutura.controle.repeticao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/exercicios/exercicios.iml" filepath="$PROJECT_DIR$/exercicios/exercicios.iml" />
+    </modules>
+  </component>
+</project>
